@@ -1,0 +1,43 @@
+{
+  "app": {
+    "title": "Professional Sudoku Game"
+  },
+  "levels": {
+    "title": "Level",
+    "beginner": "Beginner",
+    "intermediate": "Intermediate",
+    "hard": "Hard",
+    "expert": "Expert"
+  },
+  "game": {
+    "score": "Score",
+    "anonymous": "Anonymous",
+    "draft": "Draft Mode",
+    "draftOn": "Draft On",
+    "hint": "Hint",
+    "undo": "Undo",
+    "redo": "Redo",
+    "availableDigits": "Available Digits",
+    "readyToPlay": "Ready to Play?",
+    "selectDifficulty": "Select a difficulty level to start a new game.",
+    "startJourney": "Select a difficulty level below to start your Sudoku journey!",
+    "paused": "Game Paused",
+    "resume": "RESUME GAME",
+    "victory": "VICTORY!",
+    "finalScore": "Final Score",
+    "enterName": "Enter your name...",
+    "saveRecords": "SAVE TO RECORDS",
+    "newGame": "New {level}",
+    "masteredPuzzle": "You've mastered this puzzle! Would you like to try a harder level?",
+    "tryHarder": "Try a harder level?"
+  },
+  "leaderboard": {
+    "title": "Leaderboard",
+    "reset": "RESET",
+    "confirmReset": "Are you sure you want to reset the leaderboard?",
+    "noRecords": "No records yet"
+  },
+  "errors": {
+    "boardGenerationFailed": "Failed to generate the game board."
+  }
+}

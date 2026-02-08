@@ -1,0 +1,44 @@
+{
+  "app": {
+    "title": "Profesyonel Sudoku Oyunu"
+  },
+  "levels": {
+    "title": "Seviye",
+    "beginner": "Başlangıç",
+    "intermediate": "Orta",
+    "hard": "Zor",
+    "expert": "Uzman"
+  },
+  "game": {
+    "score": "Puan",
+    "anonymous": "Anonim",
+    "draft": "Taslak Modu",
+    "draftOn": "Taslak Açık",
+    "hint": "İpucu",
+    "undo": "Geri Al",
+    "redo": "İleri Al",
+    "availableDigits": "Kullanılabilir Rakamlar",
+    "readyToPlay": "Oynamaya Hazır mısın?",
+    "selectDifficulty": "Yeni bir oyun başlatmak için bir zorluk seviyesi seçin.",
+    "startJourney": "Sudoku yolculuğuna başlamak için aşağıdan bir zorluk seviyesi seç!",
+    "paused": "Oyun Duraklatıldı",
+    "resume": "OYUNA DEVAM ET",
+    "victory": "TEBRİKLER!",
+    "finalScore": "Toplam Puan",
+    "enterName": "Adınızı girin...",
+    "saveRecords": "SKORU KAYDET",
+    "newGame": "Yeni {level}",
+    "masteredPuzzle": "Bu bulmacayı çözdünüz! Daha zor bir seviye denemek ister misiniz?",
+    "tryHarder": "Daha zor bir seviye dene?"
+  },
+  "leaderboard": {
+    "title": "Liderlik Tablosu",
+    "reset": "SIFIRLA",
+    "confirmReset": "Liderlik tablosunu sıfırlamak istediğinizden emin misiniz?",
+    "noRecords": "Henüz kayıt yok"
+  },
+  "errors": {
+"boardGenerationFailed": "Oyun tahtası oluşturulamadı."
+  }
+}
+  
