@@ -8,8 +8,8 @@ The project is developed with **Vue 3**, **TypeScript**, and **Vite**, and follo
 ## 🎨 Application Preview
 
 <p align="center">
-  <img src="docs/images/sudoku-light.png" width="45%" />
-  <img src="docs/images/sudoku-dark.png" width="45%" />
+  <img src="docs/images/light.png" width="45%" />
+  <img src="docs/images/dark.png" width="45%" />
 </p>
 
 ---
