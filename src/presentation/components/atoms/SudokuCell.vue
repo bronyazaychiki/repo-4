@@ -1,12 +1,9 @@
 <script setup lang="ts">
-import { computed, watch } from "vue";
+import { computed } from "vue";
 import { vNumbersOnly } from "../../directives/vNumbersOnly";
 import { useGameLogic } from "../../composables/useGameLogic";
 import type { ICell } from "../../../core/entities/ICell";
 import { useThrottle } from "../../composables/useThrottle";
-import { useGameStore } from "@/presentation/store/useGameStore";
-
-const store = useGameStore();
 
 const props = defineProps<{
   index: number;
@@ -16,9 +13,6 @@ const { grid, handleCellInput } = useGameLogic();
 
 const cell = computed<ICell | undefined>(() => grid.value[props.index]);
 
-watch(cell, (newCell) => {
-  
-});
 
 const throttledInput = useThrottle((index: number, val: number) => {
   handleCellInput(index, val);
