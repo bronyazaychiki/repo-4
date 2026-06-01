@@ -35,3 +35,6 @@ dist-ssr
 coverage/
 *.lcov
 coverage-final.json
+# Build artifacts
+.pnpm-store
+dist
